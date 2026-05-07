@@ -1,0 +1,16 @@
+# Maven build output
+target/
+
+# Runtime output files
+crawl_result.json
+profileData.txt
+profile.txt
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# OS files
+Thumbs.db
+.DS_Store
